@@ -3,7 +3,7 @@
 Oasis was originally an acronym, but then I forgot what it stood for and kept it as the name.
 
 <h3> list of commands </h3>
--minecraft (so sue me. i have weird priorities)
+-minecraft (so sue me. i have weird priorities)<br>
 -cmd
 -open app (opens the app at the end of the filepath you give it)
 -temp database (similar to a database, but you without the search function, you instead type the name of the file you want. if it does not exist, it will create it.)
