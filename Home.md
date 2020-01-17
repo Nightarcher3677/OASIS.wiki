@@ -1,7 +1,3 @@
-<h1>Welcome to the OASIS wiki!</h1>
-<h3>Behind the name</h3>
-Oasis was originally an acronym, but then I forgot what it stood for and kept it as the name.
-
 <h3> list of commands </h3>
 -minecraft (so sue me. i have weird priorities)<br>
 -cmd<br>
