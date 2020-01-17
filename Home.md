@@ -1,3 +1,4 @@
+<h1>Welcome to the OASIS wiki!</h1>
 <h3> list of commands </h3>
 -minecraft (so sue me. i have weird priorities)<br>
 -cmd<br>
