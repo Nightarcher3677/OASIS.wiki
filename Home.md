@@ -1,4 +1,8 @@
 <h1>Welcome to the OASIS wiki!</h1>
+
+<h2>WARNING</h2>
+This program is only confirmed to work on python 3.7 . it will only function on versions that can properly use the os.popen() command
+
 <h3> list of commands </h3>
 -minecraft (so sue me. i have weird priorities)<br>
 -cmd<br>
