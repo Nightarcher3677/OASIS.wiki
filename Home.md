@@ -12,5 +12,5 @@ This program is only confirmed to work on python 3.7 . it will only function on 
 -read file<br>
 -delete file<br>
 -chrome (opens chrome)<br>
--chat (host for the chat function in oasis_recipient. oasis_recipient uses the ip adress of the computer running oasis.py to establish a link. only works if oasis_recipient knows the other person's ip address)<br>
+-chat (currently set ip adress. future updates will incorporate the ability to choose ip. recommended to only use chat in the LAN, as the connection is not encrypted)<br>
 -exit (exits oasis)<br>
